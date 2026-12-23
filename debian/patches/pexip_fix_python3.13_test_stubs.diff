@@ -1,0 +1,54 @@
+--- a/tests/test_type_stubs.py
++++ b/tests/test_type_stubs.py
+@@ -11,12 +11,7 @@
+ 
+ constants_stub_header = """
+ import sys
+-from typing import NamedTuple
+-
+-if sys.version_info >= (3, 8):
+-    from typing import Final
+-else:
+-    from typing_extensions import Final
++from typing import Final, NamedTuple
+ 
+ class __KeyData(NamedTuple):  # __KeyData type
+     href: str
+@@ -64,7 +59,7 @@
+ 
+     Compare it against the existing stub :file:`xmlsec/constants.pyi`.
+     """
+-    stub = request.config.rootpath / 'src' / 'xmlsec' / 'constants.pyi'
++    stub = request.config.rootpath / 'xmlsec' / 'constants.pyi'
+     mode = black.FileMode(target_versions={black.TargetVersion.PY39}, line_length=130, is_pyi=True, string_normalization=False)
+     formatted = black.format_file_contents(gen_constants_stub(), fast=False, mode=mode)
+     assert formatted == stub.read_text()
+--- a/src/xmlsec/constants.pyi
++++ b/src/xmlsec/constants.pyi
+@@ -25,7 +25,6 @@
+ KeyDataDes: Final[__KeyData]
+ KeyDataDsa: Final[__KeyData]
+ KeyDataEc: Final[__KeyData]
+-KeyDataEcdsa: Final[__KeyData]
+ KeyDataEncryptedKey: Final[__KeyData]
+ KeyDataFormatBinary: Final[int]
+ KeyDataFormatCertDer: Final[int]
+@@ -97,7 +96,6 @@
+ TransformEnveloped: Final[__Transform]
+ TransformExclC14N: Final[__Transform]
+ TransformExclC14NWithComments: Final[__Transform]
+-TransformHmacMd5: Final[__Transform]
+ TransformHmacRipemd160: Final[__Transform]
+ TransformHmacSha1: Final[__Transform]
+ TransformHmacSha224: Final[__Transform]
+@@ -112,10 +110,8 @@
+ TransformKWAes192: Final[__Transform]
+ TransformKWAes256: Final[__Transform]
+ TransformKWDes3: Final[__Transform]
+-TransformMd5: Final[__Transform]
+ TransformRemoveXmlTagsC14N: Final[__TransformNoHref]
+ TransformRipemd160: Final[__Transform]
+-TransformRsaMd5: Final[__Transform]
+ TransformRsaOaep: Final[__Transform]
+ TransformRsaPkcs1: Final[__Transform]
+ TransformRsaRipemd160: Final[__Transform]
