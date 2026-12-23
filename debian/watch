@@ -1,2 +1,4 @@
-version=4
-https://pypi.debian.net/xmlsec/xmlsec-@ANY_VERSION@@ARCHIVE_EXT@
+Version: 5
+
+Template: Pypi
+Dist: xmlsec

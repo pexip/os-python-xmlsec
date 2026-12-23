@@ -1,10 +1,5 @@
 import sys
-from typing import NamedTuple
-
-if sys.version_info >= (3, 8):
-    from typing import Final
-else:
-    from typing_extensions import Final
+from typing import Final, NamedTuple
 
 class __KeyData(NamedTuple):  # __KeyData type
     href: str
@@ -134,6 +129,12 @@ TransformSha224: Final[__Transform]
 TransformSha256: Final[__Transform]
 TransformSha384: Final[__Transform]
 TransformSha512: Final[__Transform]
+TransformUriTypeAny: Final[int]
+TransformUriTypeEmpty: Final[int]
+TransformUriTypeLocal: Final[int]
+TransformUriTypeNone: Final[int]
+TransformUriTypeRemote: Final[int]
+TransformUriTypeSameDocument: Final[int]
 TransformUsageAny: Final[int]
 TransformUsageC14NMethod: Final[int]
 TransformUsageDSigTransform: Final[int]

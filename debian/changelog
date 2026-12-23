@@ -1,3 +1,44 @@
+python-xmlsec (1.3.18-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream version 1.3.18 compatible with xmlsec 1.3.13
+    (Closes: #1154694)
+  * Enable & test nocheck profile
+  * Drop pr422.patch applied upstream
+  * Drop unused python3-hypothesis build-dependency
+  * Re-enable test_sign_case5 that was skipped since 2023
+  * Clean better (Closes: #1046504)
+
+ -- Alexandre Detiste <tchet@debian.org>  Sun, 22 Nov 2026 13:06:53 +0100
+
+python-xmlsec (1.3.17-3) unstable; urgency=medium
+
+  * Team upload.
+  * Apply Maximiliano Curia's patch:
+    Fix-test-memory-leak-detection-on-Python-3.15.patch (Closes: #1146885)
+
+ -- Margarita Manterola <marga@debian.org>  Sun, 01 Nov 2026 10:31:25 +0100
+
+python-xmlsec (1.3.17-2) unstable; urgency=medium
+
+  * Team upload.
+  * add patch for PR422 for xmlsec1 1.3.11 support (closes: #1138515)
+
+ -- Rene Engelhard <rene@debian.org>  Sun, 31 May 2026 09:56:32 +0200
+
+python-xmlsec (1.3.17-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream version 1.3.17 (Closes: #1138490)
+  * Drop patch applied upstream
+  * Switch to pybuild-plugin-pyproject
+  * Add debian/salsa-ci.yml
+  * Add debian/upstream/metadata
+  * Rewrite d/watch in v5 format
+  * Bump Standards-Version to 4.7.4, drop Priority: tag
+
+ -- Alexandre Detiste <tchet@debian.org>  Sat, 30 May 2026 22:59:12 +0200
+
 python-xmlsec (1.3.14-3+pexip25u3) pexip-trixie; urgency=medium
 
   * Rebuild for libxmlsec1 bump.
@@ -19,7 +60,7 @@ python-xmlsec (1.3.14-3+pexip25u1) pexip-trixie; urgency=medium
 python-xmlsec (1.3.14-3) unstable; urgency=medium
 
   * Team upload.
-  * Remove python3-mock build-dependency
+  * Remove python3-toml build-dependency
 
  -- Alexandre Detiste <tchet@debian.org>  Wed, 14 May 2025 23:52:31 +0200
 
