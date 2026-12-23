@@ -1,6 +1,7 @@
 python-xmlsec (1.3.18-1+deb14u0+pexip25u1) pexip-trixie; urgency=medium
 
   * New upstream release
+  * Temporarily patch out 3.15 trove classifier for backport.
 
  -- Mark Hymers <mark.hymers@pexip.com>  Wed, 23 Dec 2026 08:53:00 +0000
 
