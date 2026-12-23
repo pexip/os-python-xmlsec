@@ -23,7 +23,7 @@ Testsuite: autopkgtest-pkg-pybuild
 Homepage: https://github.com/xmlsec/python-xmlsec
 Vcs-Browser: https://salsa.debian.org/python-team/packages/python-xmlsec
 Vcs-Git: https://salsa.debian.org/python-team/packages/python-xmlsec.git
-XS-Pexip-Upstream: http://deb.debian.org/debian/ trixie
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: python3-xmlsec
 Architecture: any
